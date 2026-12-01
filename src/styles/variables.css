@@ -1,0 +1,95 @@
+
+:root {
+  /* =================================
+     BRAND IDENTITY
+  ================================= */
+
+  --color-primary: #101D32;
+  --color-primary-light: #172A45;
+  --color-secondary: #315E85;
+  --color-accent: #C4A878;
+  --color-accent-hover: #B29460;
+
+  /* =================================
+     BACKGROUND COLORS
+  ================================= */
+
+  --color-white: #FFFFFF;
+  --color-background: #F3F5F7;
+  --color-surface: #FFFFFF;
+  --color-dark: #101D32;
+
+  /* =================================
+     TEXT COLORS
+  ================================= */
+
+  --color-heading: #202B3C;
+  --color-body: #536174;
+  --color-muted: #8993A2;
+  --color-light-text: #F3F5F7;
+
+  /* =================================
+     TYPOGRAPHY
+  ================================= */
+
+  --font-primary: 'Inter', sans-serif;
+  --font-heading: 'Manrope', sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* =================================
+     LAYOUT
+  ================================= */
+
+  --container-width: 1280px;
+  --header-height: 80px;
+
+  --section-spacing: 100px;
+  --section-spacing-mobile: 64px;
+
+  /* =================================
+     BORDER RADIUS
+  ================================= */
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* =================================
+     SHADOWS
+  ================================= */
+
+  --shadow-sm: 0 2px 8px rgba(16, 29, 50, 0.05);
+
+  --shadow-md: 0 8px 24px rgba(16, 29, 50, 0.08);
+
+  --shadow-lg: 0 16px 48px rgba(16, 29, 50, 0.12);
+
+  /* =================================
+     TRANSITIONS
+  ================================= */
+
+  --transition-fast: 0.2s ease;
+  --transition: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  /* =================================
+     Z-INDEX
+  ================================= */
+
+  --z-dropdown: 100;
+  --z-sticky: 500;
+  --z-modal: 1000;
+}

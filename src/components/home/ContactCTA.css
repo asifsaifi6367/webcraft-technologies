@@ -1,0 +1,132 @@
+
+.contact-cta-section {
+  padding: 100px 0;
+  background: #ffffff;
+}
+
+.contact-cta-card {
+  min-height: 390px;
+  padding: 65px 70px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #101d32;
+  color: #ffffff;
+}
+
+.contact-cta-content {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.contact-cta-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #c4a878;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+.contact-cta-content h2 {
+  margin: 22px 0 18px;
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(32px, 4.5vw, 52px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+}
+
+.contact-cta-content h2 span {
+  color: #c4a878;
+}
+
+.contact-cta-content p {
+  max-width: 540px;
+  margin: 0;
+  color: #c0c9d5;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.contact-cta-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.contact-cta-note {
+  color: #aeb9c8;
+  font-size: 12px;
+}
+
+.contact-cta-decoration {
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  top: -130px;
+  right: -70px;
+  border: 1px solid rgba(196, 168, 120, 0.2);
+  border-radius: 50%;
+}
+
+.contact-cta-decoration::before,
+.contact-cta-decoration::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(196, 168, 120, 0.15);
+  border-radius: 50%;
+}
+
+.contact-cta-decoration::before {
+  inset: 35px;
+}
+
+.contact-cta-decoration::after {
+  inset: 75px;
+}
+
+.contact-cta-mark {
+  position: absolute;
+  right: 115px;
+  bottom: 20px;
+  color: rgba(255, 255, 255, 0.045);
+  font-family: "Manrope", sans-serif;
+  font-size: 190px;
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  .contact-cta-section {
+    padding: 70px 0;
+  }
+
+  .contact-cta-card {
+    min-height: 360px;
+    padding: 40px 25px;
+  }
+
+  .contact-cta-content h2 {
+    letter-spacing: -1px;
+  }
+
+  .contact-cta-mark {
+    right: 10px;
+    bottom: 5px;
+    font-size: 120px;
+  }
+
+  .contact-cta-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 14px;
+  }
+}

@@ -1,0 +1,443 @@
+
+/* =================================
+   WEBCRAFT TECHNOLOGIES
+   PREMIUM NAVBAR
+================================= */
+
+.site-header {
+  width: 100%;
+  height: var(--header-height);
+  background: var(--color-white);
+  border-bottom: 1px solid rgba(16, 29, 50, 0.08);
+  padding: 10px;
+  position: sticky;
+  top: 15px;
+  z-index: var(--z-sticky);
+  transition: var(--transition);
+}
+
+/* NAVBAR LAYOUT */
+
+.navbar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+/* =================================
+   PREMIUM BRAND LOGO
+================================= */
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+/* LOGO SYMBOL */
+
+.brand-symbol {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 15px;
+  overflow: hidden;
+
+  background: #071C37;
+
+  box-shadow: 0 7px 20px rgba(16, 29, 50, 0.18);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.brand-symbol svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* LOGO HOVER */
+
+.navbar-brand:hover .brand-symbol {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 24px rgba(16, 29, 50, 0.22),
+    0 0 12px rgba(196, 168, 120, 0.15);
+}
+
+/* GOLD DIVIDER */
+
+.brand-divider {
+  display: block;
+  width: 2px;
+  height: 46px;
+  flex-shrink: 0;
+  background: #C4A878;
+  opacity: 0.9;
+}
+
+/* =================================
+   BRAND TYPOGRAPHY
+================================= */
+
+.brand-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.05;
+  color: #101D32;
+  white-space: nowrap;
+}
+
+.brand-name-accent {
+  color: #315E85;
+}
+
+.brand-tagline {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.3;
+  color: #315E85;
+  white-space: nowrap;
+}
+
+.brand-tagline span {
+  color: #C4A878;
+  padding: 0 3px;
+}
+
+/* =================================
+   NAVIGATION MENU
+================================= */
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-link {
+  position: relative;
+  display: inline-block;
+  padding: 10px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-heading);
+  text-decoration: none;
+  transition: color var(--transition);
+  white-space: nowrap;
+}
+
+/* HOVER + ACTIVE */
+
+.navbar-link:hover,
+.navbar-link.active {
+  color: var(--color-secondary);
+}
+
+/* UNDERLINE EFFECT */
+
+.navbar-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+  width: 0;
+  height: 2px;
+  background: var(--color-accent);
+  transition: width var(--transition);
+}
+
+.navbar-link:hover::after,
+.navbar-link.active::after {
+  width: 100%;
+}
+
+/* =================================
+   GET STARTED BUTTON
+================================= */
+
+.navbar-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 21px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-white);
+  background: var(--color-primary);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.navbar-actions .btn:hover {
+  background: var(--color-secondary);
+  transform: translateY(-2px);
+}
+
+/* =================================
+   MOBILE TOGGLE
+================================= */
+
+.navbar-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: var(--color-primary);
+  background: var(--color-background);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 1100px) {
+
+  .navbar {
+    gap: 18px;
+  }
+
+  .navbar-menu {
+    gap: 20px;
+  }
+
+  .navbar-links {
+    gap: 17px;
+  }
+
+  .navbar-link {
+    font-size: 13px;
+  }
+
+  .navbar-brand {
+    gap: 11px;
+  }
+
+  .brand-symbol {
+    width: 48px;
+    height: 48px;
+  }
+
+  .brand-divider {
+    height: 38px;
+  }
+
+  .brand-name {
+    font-size: 20px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-tagline {
+    font-size: 8px;
+    letter-spacing: 1.2px;
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+  .site-header {
+    height: 72px;
+    top: 0;
+  }
+
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 24px;
+
+    padding: 28px 24px;
+
+    background: var(--color-white);
+    border-bottom: 1px solid rgba(16, 29, 50, 0.08);
+    box-shadow: var(--shadow-md);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+
+    transition: var(--transition);
+  }
+
+  .navbar-menu.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .navbar-links li {
+    border-bottom: 1px solid rgba(16, 29, 50, 0.07);
+  }
+
+  .navbar-link {
+    display: block;
+    padding: 15px 0;
+    font-size: 15px;
+  }
+
+  .navbar-link::after {
+    display: none;
+  }
+
+  .navbar-link.active {
+    color: var(--color-secondary);
+    font-weight: 700;
+  }
+
+  .navbar-actions {
+    width: 100%;
+  }
+
+  .navbar-actions .btn {
+    width: 100%;
+  }
+
+  /* MOBILE BRAND */
+
+  .navbar-brand {
+    gap: 9px;
+  }
+
+  .brand-symbol {
+    width: 45px;
+    height: 45px;
+    border-radius: 11px;
+  }
+
+  .brand-divider {
+    height: 34px;
+  }
+
+  .brand-name {
+    font-size: 17px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-tagline {
+    font-size: 7px;
+    letter-spacing: 0.8px;
+    line-height: 1.3px 
+  }
+}
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    gap: 8px;
+  }
+
+  .brand-symbol {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-divider {
+    height: 30px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+
+  .brand-tagline {
+    font-size: 6px;
+    letter-spacing: 0.6px;
+  }
+
+  .navbar-menu {
+    padding: 22px 20px;
+  }
+}
+
+/* =================================
+   EXTRA SMALL MOBILE
+================================= */
+
+@media (max-width: 380px) {
+
+  .navbar-brand {
+    gap: 6px;
+  }
+
+  .brand-symbol {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand-divider {
+    height: 28px;
+  }
+
+  .brand-name {
+    font-size: 13px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-tagline {
+    font-size: 5.5px;
+    letter-spacing: 0.3px;
+  }
+}
+/* BRAND TAGLINE POSITION FIX */
+.navbar-brand .brand-content .brand-tagline {
+  position: relative;
+  left: 12px;
+}
