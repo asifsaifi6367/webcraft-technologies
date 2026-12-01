@@ -20,50 +20,59 @@ const Navbar = () => {
 
   const closeMenu = () => setMenuOpen(false);
 
+  // Scroll to top when clicking the current page link
+  const handleNavigation = (path) => {
+    closeMenu();
+
+    if (window.location.pathname === path) {
+      window.scrollTo({
+        top: 0,
+        left: 0,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <header className="site-header">
       <div className="container">
         <nav className="navbar" aria-label="Main navigation">
 
           {/* WEBCRAFT TECHNOLOGIES BRAND */}
-         
-{/* WEBCRAFT TECHNOLOGIES PREMIUM BRAND */}
+          <NavLink
+            to="/"
+            className="navbar-brand"
+            onClick={() => handleNavigation("/")}
+          >
+            {/* WC LOGO ICON */}
+            <div className="brand-symbol">
+              <img
+                src="/webcraft-logo.png"
+                alt="WebCraft Technologies Logo"
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "contain",
+                  display: "block",
+                }}
+              />
+            </div>
 
-<NavLink
-  to="/"
-  className="navbar-brand"
-  onClick={closeMenu}
->
-  {/* WC LOGO ICON */}
-  <div className="brand-symbol">
-       <img
-    src="/webcraft-logo.png"
-    alt="WebCraft Technologies Logo"
-    style={{
-      width: "100%",
-      height: "100%",
-      objectFit: "contain",
-      display: "block"
-    }}
-  />
+            {/* GOLD DIVIDER */}
+            <span className="brand-divider"></span>
 
-  </div>
+            {/* BRAND NAME AND TAGLINE */}
+            <div className="brand-content">
+              <span className="brand-name">
+                WebCraft
+                <span className="brand-name-accent">Technologies</span>
+              </span>
 
-  {/* GOLD DIVIDER */}
-  <span className="brand-divider"></span>
-
-  {/* BRAND NAME AND TAGLINE */}
-  <div className="brand-content">
-    <span className="brand-name">
-      WebCraft<span className="brand-name-accent">Technologies</span>
-    </span>
-
-    <span className="brand-tagline">
-           DIGITAL SOLUTIONS <span>&</span> TECHNOLOGY
-    </span>
-  </div>
-</NavLink>
-
+              <span className="brand-tagline">
+                DIGITAL SOLUTIONS <span>&</span> TECHNOLOGY
+              </span>
+            </div>
+          </NavLink>
 
           {/* DESKTOP NAVIGATION */}
           <div className={`navbar-menu ${menuOpen ? "active" : ""}`}>
@@ -76,7 +85,7 @@ const Navbar = () => {
                     className={({ isActive }) =>
                       `navbar-link ${isActive ? "active" : ""}`
                     }
-                    onClick={closeMenu}
+                    onClick={() => handleNavigation(link.path)}
                   >
                     {link.name}
                   </NavLink>
