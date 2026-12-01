@@ -37,7 +37,7 @@ const Navbar = () => {
   {/* WC LOGO ICON */}
   <div className="brand-symbol">
        <img
-     src="/src/public/webcraft-logo.png"
+    src="/webcraft-logo.png"
     alt="WebCraft Technologies Logo"
     style={{
       width: "100%",
