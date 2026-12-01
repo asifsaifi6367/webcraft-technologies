@@ -17,12 +17,19 @@
   box-sizing: border-box;
 }
 
+
 /* HTML */
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 80px;
+  scroll-padding-top: 90px;
   -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
 }
 
 /* BODY */
@@ -137,4 +144,8 @@ textarea {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-primary);
+}
+.pricing-packages,
+.contact-main-section {
+  scroll-margin-top: 90px;
 }

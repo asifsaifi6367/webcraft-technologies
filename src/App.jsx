@@ -1,6 +1,6 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import ScrollToTop from "./components/common/ScrollToTop";
 import MainLayout from "./components/layout/MainLayout";
 
 import Home from "./pages/Home";
@@ -13,6 +13,7 @@ import Contact from "./pages/Contact";
 const App = () => {
   return (
     <BrowserRouter>
+    <ScrollToTop />
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />

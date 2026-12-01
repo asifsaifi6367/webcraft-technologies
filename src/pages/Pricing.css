@@ -167,3 +167,6 @@
     min-height: auto;
   }
 }
+.pricing-packages {
+  scroll-margin-top: 90px;
+}
