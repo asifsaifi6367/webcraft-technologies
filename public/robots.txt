@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://webcraft-technologies.pages.dev/sitemap.xml
+
